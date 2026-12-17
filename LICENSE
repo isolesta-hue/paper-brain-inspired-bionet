@@ -1,26 +1,53 @@
-MIT License
+Helix / Dami Non-Commercial Research License & CC BY-NC 4.0
 
-Copyright (c) 2026 isolesta-hue
+Copyright (c) 2026 isolesta-hue. All rights reserved.
+
+===========================================================================
+1. SOFTWARE, SOURCE CODE, AND MODEL WEIGHTS (NON-COMMERCIAL RESEARCH ONLY)
+===========================================================================
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+of this software, source code, scripts, and associated model weights (the
+"Software"), to use, copy, modify, and distribute the Software strictly for
+NON-COMMERCIAL academic research, personal study, and educational purposes,
+subject to the following conditions:
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. Non-Commercial Restriction:
+   You may NOT use, reproduce, distribute, sublicense, host as a paid service,
+   or create derivative works from the Software (or any model weights trained
+   or derived from it) for any commercial purpose, commercial product, or
+   direct/indirect monetary gain without prior written permission from the
+   copyright holder (isolesta-hue).
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+2. Attribution:
+   The above copyright notice, this license notice, and attribution to the
+   original author (isolesta-hue) must be included in all copies or
+   substantial portions of the Software and in any publication referencing it.
 
-The text, figures and records in this repository (the paper and its translation,
-the Markdown files, the result files and the answer files) are licensed under
-Creative Commons Attribution 4.0 International (CC BY 4.0):
-https://creativecommons.org/licenses/by/4.0/
+3. Personal Memory Exclusion:
+   Personal lifelong memory files (*.helixmem), personal question notebooks,
+   private interaction histories, and personal datasets belonging to the
+   author are strictly private and are NOT granted under this license.
+
+4. No Warranty:
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+   FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+   DEALINGS IN THE SOFTWARE.
+
+===========================================================================
+2. PAPERS, TEXT, FIGURES, AND EXPERIMENTAL RECORDS (CC BY-NC 4.0)
+===========================================================================
+
+All papers, manuscripts, translations, Markdown documents, figures,
+diagrams, benchmark tables, and experimental records in this repository are
+licensed under the Creative Commons Attribution-NonCommercial 4.0
+International License (CC BY-NC 4.0):
+
+  https://creativecommons.org/licenses/by-nc/4.0/
+
+For commercial licensing inquiries, please contact the copyright holder
+(isolesta-hue) directly.
